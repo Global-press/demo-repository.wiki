@@ -9,4 +9,9 @@
 - [🛠️ Troubleshooting Modules](Troubleshooting-Modules)
 - [📈 Monetization Strategy](Monetization-Strategy)
 - [📄 Terms of Service](Terms-of-Service)
+- [📄 Terms of Service](Terms-of-Service)
+- [📊 Contributor Analytics](Contributor-Analytics)
+- [📥 RSS Feed Logic](RSS-Feed-Logic)
+- [🧬 XML Overlay Templates](XML-Overlay-Templates)
+- [📣 Publishing Alerts](Publishing-Alerts)
 <img width="1024" height="1024" alt="global press image" src="https://github.com/user-attachments/assets/21fd1391-5be4-4c91-888d-3072f64fd4e9" />
